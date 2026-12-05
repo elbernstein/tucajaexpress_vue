@@ -15,6 +15,7 @@
   <!-- Header End -->
 
   <TrackingModal ref="trackingModalRef" />
+  <AppPromoModal />
     <!-- Header End -->
   <!-- Sección de Servicios Renovada -->
   <section class="services-section section-padding bg-light-alt">
@@ -542,6 +543,7 @@
 <script setup>
 import { ref } from 'vue'; // Asegúrate de importar ref
 import TrackingModal from '@/components/TrackingModal.vue';
+import AppPromoModal from '@/components/AppPromoModal.vue';
 import MapaInteractivo from '@/components/MapaInteractivo.vue';
 import QuoteForm from '@/components/QuoteForm.vue';
 
